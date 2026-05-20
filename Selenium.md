@@ -25,7 +25,7 @@ pip install selenium
 
 ### 3. Установка WebDriver
 - **ChromeDriver** (для браузера Chrome):
-  1. Скачайте версию, совместимую с вашим Chrome: https://chromedriver.chromium.org/downloads
+  1. Скачайте версию, совместимую с вашим Chrome: https://googlechromelabs.github.io/chrome-for-testing/
   2. Распакуйте файл и добавьте путь к нему в переменные среды (или укажите путь в коде)
 
 ---
